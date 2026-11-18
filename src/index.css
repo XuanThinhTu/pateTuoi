@@ -15,7 +15,7 @@
   --yellow: #f2cb62;
   --line: rgba(36, 70, 61, 0.18);
   --font-body: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
-  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-display: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
 }
 
 * { box-sizing: border-box; }
