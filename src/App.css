@@ -1,6 +1,6 @@
 .site-shell {
   min-height: 100vh;
-  overflow: hidden;
+  overflow-x: clip;
 }
 
 .announcement {
@@ -20,8 +20,9 @@
 .announcement a { text-align: right; text-underline-offset: 3px; }
 
 .site-header {
-  position: relative;
-  z-index: 20;
+  position: sticky;
+  top: 0;
+  z-index: 100;
   min-height: 82px;
   padding: 0 clamp(20px, 4vw, 64px);
   display: grid;
@@ -30,6 +31,7 @@
   gap: 40px;
   background: var(--cream);
   border-bottom: 1px solid var(--line);
+  box-shadow: 0 8px 24px rgba(23, 56, 47, 0.06);
 }
 
 .brand {
