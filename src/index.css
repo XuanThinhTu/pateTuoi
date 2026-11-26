@@ -1,33 +1,95 @@
 :root {
   font-family: var(--font-body);
-  color: #24463d;
-  background: #fffaf1;
+  color: var(--espresso);
+  background: var(--white);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --ink: #24463d;
-  --ink-deep: #17382f;
-  --cream: #fff7e8;
-  --paper: #fffcf7;
-  --orange: #f47a45;
-  --orange-dark: #dc5e2d;
-  --sage: #bcd2b4;
-  --yellow: #f2cb62;
-  --line: rgba(36, 70, 61, 0.18);
+
+  /* Butternut Box inspired palette */
+  --white: #ffffff;
+  --cream: #fdf6d8;
+  --cream-soft: #fffaf0;
+  --butter: #ffe180;
+  --butter-deep: #f7cf54;
+  --espresso: #522a10;
+  --espresso-muted: #764c31;
+  --berry: #943154;
+  --berry-dark: #782342;
+  --berry-soft: #f5e4ea;
+  --sky: #9bc3fe;
+  --sky-ink: #1c3d6e;
+  --cobalt: #234e88;
+  --green: #00b67a;
+  --green-soft: #e3f7ef;
+  --red: #d94646;
+  --red-soft: #fdecec;
+  --line: rgba(82, 42, 16, 0.14);
+  --line-strong: rgba(82, 42, 16, 0.28);
+
+  /* Typography */
   --font-body: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
-  --font-display: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  --font-display: "IBM Plex Sans Condensed", "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+
+  /* Radii & layout */
+  --radius-xl: 20px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-pill: 9999px;
+  --container-max: 1240px;
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--paper); }
-button, input, select { font: inherit; }
-button, a { -webkit-tap-highlight-color: transparent; }
-button { cursor: pointer; }
-a { color: inherit; }
-img { max-width: 100%; display: block; }
-#root { min-height: 100vh; }
-::selection { color: var(--ink-deep); background: #f9d07b; }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--white);
+  color: var(--espresso);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: var(--espresso);
+  background: var(--butter);
+}
 
 .sr-only {
   position: absolute;
